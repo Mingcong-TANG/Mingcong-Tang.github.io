@@ -12,8 +12,10 @@
 
   /* ---------- Settings you can tweak ---------- */
   var SEED = 20261007;          // change this number for a different tree shape
-  var BARK = ['#4d4034', '#57493b', '#63543f', '#6f6048', '#7a6c52'];
-  var LEAVES = ['#5f8a52', '#6f9a5c', '#7ea566', '#8fb277', '#a6c38c', '#bccf98'];
+  var BARK = ['#4a3f31', '#54493a', '#5f5640', '#6b6447', '#76714f'];
+  var LEAVES = ['#3f7d47', '#4f8f4f', '#62a257', '#79b562', '#96c771', '#b5d98a'];
+  var FULLNESS = 0.8;           // extra leaves on top of the original crown (0 = original)
+  var LEAF_SCALE = 1.12;        // leaf size multiplier
   var START = 0.5;              // how grown the tree is at the top of a long page
   var INTRO_MS = 2200;          // length of the first growth when the page opens
 
@@ -29,6 +31,17 @@
   function pick(list) { return list[Math.floor(rand() * list.length)]; }
   function r1(n) { return Math.round(n * 10) / 10; }
   function clamp01(n) { return n < 0 ? 0 : n > 1 ? 1 : n; }
+
+  // A second, separate random stream for the extra leaves and the grass,
+  // so the branches keep exactly the same shape as before.
+  var seed2 = SEED ^ 0x5bd1e995;
+  function rand2() {
+    seed2 = (seed2 + 0x6D2B79F5) | 0;
+    var t = Math.imul(seed2 ^ (seed2 >>> 15), 1 | seed2);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+  function between2(a, b) { return a + (b - a) * rand2(); }
 
   /* ---------- Build the tree as data ----------
      Angles are in radians, 0 = straight up. Times are in "growth units":
@@ -75,6 +88,22 @@
         alpha: between(0.72, 0.95),
         t0: t + between(0, 0.15),
         dur: between(0.2, 0.35)
+      });
+    }
+    // extra leaves for a fuller, greener crown
+    var extra = Math.round(count * FULLNESS + rand2() * 0.5);
+    for (var e = 0; e < extra; e++) {
+      var ea = angle + between2(-2, 2);
+      var er = between2(spread * 0.2, spread * 1.35);
+      leaves.push({
+        x: x + Math.sin(ea) * er,
+        y: y - Math.cos(ea) * er,
+        deg: (ea * 180 / Math.PI) - 90 + between2(-30, 30),
+        size: between2(7, 13),
+        color: LEAVES[Math.floor(rand2() * LEAVES.length)],
+        alpha: between2(0.7, 0.95),
+        t0: t + between2(0.05, 0.3),
+        dur: between2(0.2, 0.4)
       });
     }
   }
@@ -139,21 +168,64 @@
   leaves.forEach(function (l) { total = Math.max(total, l.t0 + l.dur); });
 
   /* ---------- Draw it ---------- */
-  var ground = document.createElementNS(NS, 'path');
-  ground.setAttribute('d', 'M70 994 Q300 978 530 994');
-  ground.setAttribute('fill', 'none');
-  ground.setAttribute('stroke', '#b8c4a0');
-  ground.setAttribute('stroke-width', '2');
-  ground.setAttribute('stroke-linecap', 'round');
-  svg.appendChild(ground);
+  // The whole tree sways gently from its base (see .tree-sway in library.css)
+  var sway = document.createElementNS(NS, 'g');
+  sway.setAttribute('class', 'tree-sway');
+  svg.appendChild(sway);
 
   var wood = document.createElementNS(NS, 'g');
   wood.setAttribute('fill', 'none');
   wood.setAttribute('stroke-linecap', 'round');
-  svg.appendChild(wood);
+  sway.appendChild(wood);
 
-  var foliage = document.createElementNS(NS, 'g');
-  svg.appendChild(foliage);
+  // Leaves live in three groups that rustle a little out of step with each other
+  var foliage = [];
+  for (var fg = 0; fg < 3; fg++) {
+    var group = document.createElementNS(NS, 'g');
+    group.setAttribute('class', 'foliage foliage-' + fg);
+    sway.appendChild(group);
+    foliage.push(group);
+  }
+
+  /* ---------- Grass and a few small flowers at the foot of the tree ---------- */
+  var GRASS = ['#4f8a45', '#5f9a4f', '#72aa58', '#86b964', '#9cc874'];
+  var meadow = document.createElementNS(NS, 'g');
+  meadow.setAttribute('class', 'meadow');
+  meadow.setAttribute('fill', 'none');
+  meadow.setAttribute('stroke-linecap', 'round');
+  svg.appendChild(meadow);
+  var tufts = [document.createElementNS(NS, 'g'), document.createElementNS(NS, 'g')];
+  tufts.forEach(function (tg, i) { tg.setAttribute('class', 'grass grass-' + i); meadow.appendChild(tg); });
+
+  for (var gi = 0; gi < 240; gi++) {
+    // more blades close to the trunk, thinning out toward the edges
+    var gx = 300 + (rand2() + rand2() + rand2() - 1.5) * 340;
+    var gh = between2(16, 48) * (1 - Math.min(Math.abs(gx - 300) / 380, 0.6));
+    var lean = between2(-12, 12);
+    var blade = document.createElementNS(NS, 'path');
+    blade.setAttribute('d', 'M' + r1(gx) + ' 1000Q' + r1(gx + lean * 0.2) + ' ' + r1(1000 - gh * 0.6) + ' ' + r1(gx + lean) + ' ' + r1(1000 - gh));
+    blade.setAttribute('stroke', GRASS[Math.floor(rand2() * GRASS.length)]);
+    blade.setAttribute('stroke-width', r1(between2(1.3, 2.6)));
+    tufts[gi % 2].appendChild(blade);
+  }
+  var PETALS = ['#fffdf2', '#f6eeb4', '#fbf7e4', '#e9f3c8'];
+  for (var fi = 0; fi < 11; fi++) {
+    var fx = 300 + (rand2() - 0.5) * 440;
+    var fh = between2(26, 52);
+    var flean = between2(-6, 6);
+    var stem = document.createElementNS(NS, 'path');
+    stem.setAttribute('d', 'M' + r1(fx) + ' 1000Q' + r1(fx) + ' ' + r1(1000 - fh * 0.5) + ' ' + r1(fx + flean) + ' ' + r1(1000 - fh));
+    stem.setAttribute('stroke', '#5f9a4f');
+    stem.setAttribute('stroke-width', '1.4');
+    tufts[fi % 2].appendChild(stem);
+    var bloom = document.createElementNS(NS, 'circle');
+    bloom.setAttribute('cx', r1(fx + flean));
+    bloom.setAttribute('cy', r1(1000 - fh));
+    bloom.setAttribute('r', r1(between2(3.2, 4.8)));
+    bloom.setAttribute('fill', PETALS[Math.floor(rand2() * PETALS.length)]);
+    bloom.setAttribute('stroke', 'none');
+    tufts[fi % 2].appendChild(bloom);
+  }
 
   branches.forEach(function (b) {
     var el = document.createElementNS(NS, 'path');
@@ -168,15 +240,15 @@
   });
 
   var LEAF = 'M0 0C3 -3.4 7 -3.8 10 0C7 3.8 3 3.4 0 0Z'; // a leaf 10 units long, stem at 0,0
-  leaves.forEach(function (l) {
+  leaves.forEach(function (l, li) {
     var el = document.createElementNS(NS, 'path');
     el.setAttribute('d', LEAF);
     el.setAttribute('fill', l.color);
     el.setAttribute('fill-opacity', r1(l.alpha * 100) / 100);
-    foliage.appendChild(el);
+    foliage[li % 3].appendChild(el);
     l.el = el;
     l.base = 'translate(' + r1(l.x) + ' ' + r1(l.y) + ') rotate(' + Math.round(l.deg) + ') scale(';
-    l.k = l.size / 10;
+    l.k = l.size / 10 * LEAF_SCALE;
     l.last = -1;
   });
 
