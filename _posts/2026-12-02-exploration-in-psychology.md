@@ -3,35 +3,33 @@ title: "My Exploration in Psychology, 2019–2026"
 tags: journal, psychology
 ---
 
-One October evening, I sat down at the back of a study room with a book. I had just finished dinner and thought I would read for a little while. The book was a collection of clinical cases written by a psychotherapist.
+One October evening, I sat down at the back of a study room with a book. I had just finished dinner and thought I would read for a little while. The book was a collection of clinical cases written by a psychotherapist in Boston.
 
 By the time I finished it, it was past midnight. Somehow, an entire evening had disappeared. I remember feeling that the book had ended too soon. Surely there were a few more cases?
 
 That was during my first year of college. I declared my major in psychology and decided that I wanted to become a clinician. Figuring out what kind of research I wanted to do would take quite a bit longer.
 
-I started by joining two labs. One studied emotion and depression; the other focused on emotion and sleep problems. Both used methods such as EEG and fMRI, so my introduction to research involved programming experiments, helping collect brain activity data, and learning how to follow people’s experiences outside the lab through questionnaires, daily surveys, and wearable devices. 
-
-There was a lot to learn, and I wanted to learn all of it.
+I started by joining two labs. One studied emotion and depression; the other focused on emotion and sleep problems. Both used methods such as EEG and fMRI, so my introduction to research involved programming experiments, helping collect brain activity data, and learning how to follow people’s experiences outside the lab through questionnaires, daily surveys, and wearable devices. There was a lot to learn, and I wanted to learn all of it.
 
 As I became more familiar with the work, though, I noticed where my curiosity kept going. We were studying differences in brain activity and connectivity, but I kept wondering about the experiences that came before those differences. How did someone get to this point? What had happened in their life? How might childhood experiences or everyday stress shape the way they felt?
 
 Toward the end of my first year, I joined another lab that studied childhood adversity, stress, eating disorders, and depression. The professor leading it became my primary undergraduate mentor.
 
-Much of what I know about doing research began there. I learned how to take an idea and turn it into a study, how to adapt an existing experiment to a new question, and how to make sense of results by going back to the theory. My mentor cared deeply about both the question and the way we tried to answer it. Working with her meant learning to think carefully while also getting comfortable with the practical work of programming, designing experiments, analyzing data, and writing.
+Much of what I know about doing research began there. I learned how to develop an idea and turn it into a study, how to adapt an existing experimental paradigm to a new question, and how to make sense of results by going back to the theory. My mentor cared deeply about both the theory/question and technical skills. Working with her meant learning to think carefully while also getting comfortable with the practical work of programming, designing experiments, analyzing data, and writing.
 
-The lab had many collaborators, which gave me opportunities to learn from other professors, too. I worked on projects involving obesity and depression, emotion regulation, and cognitive processes in depression. Wanting to understand more about mental health problems across diagnoses, I also reached out to a senior researcher at a national research institute. That led to projects on impulsivity and suicidality, weekly meetings, and summer programs where I met researchers from different places.
+The lab had many collaborators, which gave me opportunities to learn from other professors, too. I reached out to several professors in the program and worked on projects involving obesity and depression, emotion regulation, and cognitive processes in depression. Wanting to understand more about mental health problems across diagnoses, I also reached out to a senior researcher at a national science institute. That led to projects on impulsivity and suicidality and transdiagnostic psychopathology, weekly meetings, and summer programs/forums where I met researchers from different places.
 
-One opportunity kept leading to another. I was very willing to follow.
-
-In my sophomore year, I went to UC Berkeley on an exchange program. It was my first experience of a different education and research system, and it opened up more possibilities than I knew what to do with. I learned R, became a staff writer for a journal organized through Dartmouth, and took classes in psychology, stats, and computer science.
+In my sophomore year, I went to UC Berkeley on an exchange program. It was my first experience of a different education and research system, and it opened up more possibilities than I knew what to do with. I learned R, became a staff writer for a journal organized through Dartmouth, and took classes in psychology, sociology, stats, and computer science.
 
 I also started thinking more seriously about what I wanted my life to look like.
 
 During one office-hour conversation, a professor walked me through the different paths I could take in psychology. She encouraged me to choose work that could get me out of bed in the morning, even during difficult stretches.
 
-I knew I wanted to work with people as a clinician. I was less sure what I wanted to spend my days studying.
+At this time, I wanted to become a clinical scientist. 
 
-Since I was enjoying my social psychology and sociology classes, I tried research on social interventions and health psychology. I worked on projects involving nudges and helped write book chapters. As I spent more time with those topics, I noticed that my attention kept returning to emotion and mental health problems.
+Since I was enjoying my social psychology and sociology classes, I tried research on social interventions in mental health disorders and health psychology, with some side projects in behavioral economics and I/O psychology. I worked on projects involving nudges and helped write book chapters. As I spent more time with those topics, I noticed that my attention kept returning to emotion and mental health problems in clinical populations.
+
+Around the same time, I came across a book exploring how the brain constructs emotions, drawing on neuroscientific research. Its ideas resonated deeply with my growing interest in stress, emotion, and psychopathology.
 
 So I followed that interest back toward developmental research. I had already been working in this area at my home university, and I wanted to understand more about how difficulties develop within families and over time.
 
