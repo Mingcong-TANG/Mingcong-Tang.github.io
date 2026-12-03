@@ -1,6 +1,6 @@
 ---
 title: "My Exploration in Psychology, 2019–2026"
-tags: journal, psychology
+tags: [journal, psychology]
 ---
 
 One October evening, I sat down at the back of a study room with a book. I had just finished dinner and thought I would read for a little while. The book was a collection of clinical cases written by a psychotherapist in Boston.
