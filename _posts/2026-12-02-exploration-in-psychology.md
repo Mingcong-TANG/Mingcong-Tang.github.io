@@ -45,6 +45,8 @@ Around the same time, I interned at a private clinic that worked with families, 
 
 As an intern, I observed assessments, discussed findings and treatment plans with my supervisor, and wrote a great many clinical reports from session recordings. I also received weekly supervision. Alongside learning about the work, I was trying to make sense of some of my own difficulties.
 
+I found that I could spend an entire day watching session recordings and working through clinical reports, so absorbed that I barely noticed the hours passing. I recognized the feeling from that October evening in the study room: there was always something more I wanted to understand about the person whose story was unfolding. This time, I could bring those questions to supervision and begin to learn how a clinician made sense of what I was seeing.
+
 Research and clinical work were now both taking up a large part of my life. I wanted to keep learning from each.
 
 After returning from Berkeley in the second semester of my sophomore year, I began reaching out to more labs and working remotely with people in different parts of the world. My clinical experiences also expanded to a psychiatric hospital, a university counseling center, and other private settings. In one role, I worked as a peer counselor to help train a chatbot. There were also volunteer organizations, summer schools, research camps, conferences, and even a startup based in San Francisco and Toronto, where I became part of the core team.
@@ -57,7 +59,7 @@ Part of what made all of this possible was the unusual flexibility of my undergr
 
 For me, that meant taking hands-on courses across the university: eye tracking, EEG, brain imaging, physiological recording, and measurement development. I could learn a method in class and then find a reason to use it in a project. I loved having that freedom, and I still miss it.
 
-Our program also had a dedicated classroom with fingerprint access. This turned out to be a very useful feature for someone whose days often began at 7am in the morning and ended around midnight.
+Our program also had a dedicated classroom with fingerprint access. This turned out to be a very useful feature for someone whose daily work began at 7 a.m. and ended at 12 a.m. every day.
 
 I spent so much time there that, during every semester, I slept in the study room for roughly half the term.
 
