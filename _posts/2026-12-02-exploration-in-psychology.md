@@ -17,13 +17,13 @@ Toward the end of my first year, I joined another lab that studied childhood adv
 
 Much of what I know about doing research began there. I learned how to develop an idea and turn it into a study, how to adapt an existing experimental paradigm to a new question, and how to make sense of results by going back to the theory. My mentor cared deeply about both the theory/question and technical skills. Working with her meant learning to think carefully while also getting comfortable with the practical work of programming, designing experiments, analyzing data, and writing.
 
-The lab had many collaborators, which gave me opportunities to learn from other professors as well. I reached out to several professors in the program and worked on projects involving obesity and depression, emotion regulation, and cognitive processes in depression. Wanting to understand more about mental health problems across diagnoses, I also reached out to a senior researcher at national science institute. That led to projects on impulsivity and suicidality in transdiagnostic psychopathology, weekly meetings, and summer programs/forums where I met researchers from different places.
+The lab had many collaborators, which gave me opportunities to learn from other professors as well. I reached out to several professors in the program and worked on projects involving obesity and depression, emotion regulation, and cognitive processes in depression. Wanting to understand more about mental health problems across diagnoses, I also reached out to a senior researcher at national science institutes. That led to projects on impulsivity and suicidality in transdiagnostic psychopathology, weekly meetings, and summer programs/forums where I met researchers from different places.
 
 In my sophomore year, I went to UC Berkeley on an exchange program. It was my first experience of a different education and research system, and it opened up more possibilities than I knew what to do with. I learned R, became a staff writer for a journal organized through Dartmouth, and took classes in psychology, sociology, stats, and computer science.
 
 I also started thinking more seriously about what I wanted my life to look like.
 
-During one office-hour conversation, a professor walked me through the different paths I could take in psychology. She encouraged me to choose work that could get me out of bed in the morning, even during difficult stretches.
+During one office hour, a professor walked me through the different paths I could take in psychology. She encouraged me to choose work that could get me out of bed in the morning, even during difficult stretches.
 
 At this time, I wanted to become both a clinical scientist and clinician. 
 
