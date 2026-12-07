@@ -57,7 +57,7 @@ Part of what made all of this possible was the unusual flexibility of my undergr
 
 For me, that meant taking hands-on courses across the university: eye tracking, EEG, brain imaging, physiological recording, and measurement development. I could learn a method in class and then find a reason to use it in a project. 
 
-I still remember one measurement course in which we were asked to develop a psychological questionnaire from scratch. My close friend Colin and I formed a team with several classmates, and I co-led the development of a measure of sexual openness among college students. We recruited what felt like half the undergraduate community on campus, going through several rounds of data collection, analysis, and refinement to develop a psychometrically sound measure.
+I still remember one measurement course in which we were asked to develop a psychological questionnaire from scratch. My friends and I formed a team with several classmates, and I co-led the development of a measure of sexual openness among college students. We recruited what felt like half the undergraduate community on campus, going through several rounds of data collection, analysis, and refinement to develop a psychometrically sound measure.
 
 Similar experiences unfolded in other courses. Someone would discover a new method, another would suggest a different analytical approach, and we would spend hours discussing, comparing, and figuring things out together. Not every project needed to become a manuscript, nor was that necessarily what motivated us. There was something genuinely wonderful about the process of collective discovery, driven simply by curiosity and the excitement of learning something new.
 
